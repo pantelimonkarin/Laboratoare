@@ -1,0 +1,58 @@
+De ales doua subiecte de interes:
+istorie/geografie/arhitectura/geografie/plante/animale/calculatoare/literatura/cinematografie/sport/stiinte/hobby-uri/turism...
+
+???? ce subiecte aleg 
+1. Ferma Scoala Cornatel
+2. taberele de vara
+
+HTML/CSS/JavaScript - scrise de noi !!!! (cu tehnicile din lab)
+
+fara biblioteci sau framework-uri (Bootstrap, jQuery, React etc.) sau sabloane de site descarcate sau generate
+
+o tehnica pe care nu am folosit-o la lab e permisa doar daca o explicam in README.md si la examen
+
+ORGANIZARE
+-tb sa apara pe github exact cum scrie pe pdf
+-lucram direct in fork
+-incarcam des, istoricul commit-urilor face parte din nota
+
+PREDARE
+-cu un pull request cu titlul "Proiect-Pantelimon Karin-Ioana-1341b"
+-in descriere scrisa adresa proiectului publicat
+ https://<username>.github.io/Laboratoare/<subgrupa>/<numeprenume>/proiect/
+-deadline 15.01.2027
+-in sapt 13 putem veni la lab sa prezentam si apoi nu mai tb sa venim in sapt 14 sau la examen
+
+VARIANTA MEA
+PANTELIMON = 10 litere
+L=10
+V=(L mod 4)+(0 sau 1)(plus 1 daca nr de litere este multiplu de 4, altfel 0)
+V=(10 mod 4)+0=2
+=>varianta 2 => V2
+
+!!Acest calcul sa apara in primele randuri din README.md!!
+
+Pt V2:
+Schema stil1.css -> albastru
+Schema stil2.css -> portocaliu
+Imagine animata -> 20% din lățime, 5 pași
+Tabelele -> 90%, aliniat la dreapta
+Câmpul numeric (D) -> an: întreg între 1900 și anul curent
+
+Pt albastru folosesc:
+#183BF0
+#DDE3FD
+#798EF6
+#0A2299
+
+Pt portocaliu folosesc:
+#E67E22
+#FDF2E9
+#F5CBA7
+#873600
+
+PUNCTAJ
+-> se acorda doar pt ce putem explica si modifica pe loc
+
+
+

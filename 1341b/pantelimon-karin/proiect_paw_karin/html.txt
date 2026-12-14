@@ -1,0 +1,56 @@
+----------------------------------
+A.     HTML - 25  pct
+----------------------------------
+Paginile :
+- index.html
+- pagina1.html
+- pagina2.html       
+- pagina3.html     au aceleasi elem comune in <body>  :
+		 	* un antet  (<div id="antet">) cu descrierea paginii sau un mesaj de bun venit
+			* un meniu de navigare (<nav>) cu linkurile către cele patru pagini, organizat ca listă neordonată;
+			* secțiunea cu conținutul principal (<div id="main">);
+			* un footer de forma „Copyright FSA gr. 1341b 2026–2027 – Pantelimon Karin-Ioana”
+
+--------------------
+index.html
+--------------------
+= un paragraf cu descrierea site-ului
+= un logo
+= o imagine animata
+= cel putin 3 link-uri catre site-uri de interes (care se deschid într-o filă nouă)
+
+--------------------
+pagina1.html
+--------------------
+-  primul subiect 
+în câteva paragrafe, cu cel puțin două niveluri de titluri interne,
+ cel puțin o listă și două imagini color
+
+--------------------
+pagina2.html       
+--------------------
+-  al doilea subiect
+organizat la fel, dar cu cel puțin un tabel 
+(antet, cel puțin 5 rânduri, cel puțin o celulă unită cu rowspan sau colspan) în loc de listă
+
+--------------------
+pagina3.html 
+--------------------
+- aplicația cu date (secțiunea D)
+
+ Cel puțin două imagini sunt fotografii făcute de mine,
+numite 
+		fotoproprie-1.jpg 
+și 
+		foto-proprie-2.jpg
+, legate de unul dintre subiecte. 
+
+Textele sunt scrise de voi, în română, și au în
+total cel puțin 300 de cuvinte.
+
+
+
+
+
+
+

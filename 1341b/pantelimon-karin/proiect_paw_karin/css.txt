@@ -1,0 +1,24 @@
+---------------------------------------
+ B.         CSS  - 20 pct
+---------------------------------------
+Fisierele       css/stil1.css
+		css/stil2.css    formateaza cele 4 pagini
+
+-> fiecare are schema de culori a variantei noastre
+-> in cazul meu schema V2
+ 
+	antetul are culoarea 1 ca fundal 
+	meniul culoarea 2
+	secțiunea principală culoarea 3
+	iar footerul culoarea 4
+
+Culorile textului și fonturile le alegem noi, astfel încât textul să fie lizibil.
+
+În ambele fișiere:
+- meniul este o listă neordonată afișată pe orizontală, fără buline, cu fiecare link ca un „buton”, cu altă culoare la
+trecerea mouse-ului (:hover) și cu linkul paginii curente evidențiat (clasa activ);
+- imaginile au un chenar în culoarea 2 – de 5 pixeli în stil1.css și de 10 pixeli în stil2.css;
+- o imagine (clasa animata) are lățimea și numărul de pași din variantă și oscilează de la stânga la dreapta paginii și
+înapoi, câte un pas pe secundă, cu o animație CSS (@keyframes);
+- tabelele au lățimea și alinierea din variantă, chenare contopite și rânduri alternante colorate (nth-child).
+
